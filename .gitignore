@@ -1,7 +1,6 @@
 # Node.js
 node_modules/
 npm-debug.log
-.env
 
 # Python
 __pycache__/
@@ -18,7 +17,6 @@ build/
 *.sqlite
 
 # IDE / Editor files (VSCode, IntelliJ, etc.)
-.vscode/
 .idea/
 *.iml
 
@@ -27,8 +25,6 @@ Thumbs.db
 .DS_Store
 
 # Ignore all .env files
-.env
-**/.env
 
 # Logs
 logs
@@ -45,7 +41,6 @@ dist-ssr
 *.local
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -54,3 +49,4 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+config.bat
